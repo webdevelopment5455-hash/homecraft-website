@@ -1,0 +1,9 @@
+{
+  "name": "homecraft-premium-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium multi-page HomeCraft architecture and contracting website prototype",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
